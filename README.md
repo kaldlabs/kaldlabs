@@ -3,6 +3,10 @@
   <p><strong>AI Engineer · Multi-Agent Systems, NLP &amp; Full-Stack Software</strong></p>
 
   <p>
+    <img src="https://github.com/user-attachments/assets/a3ba0df0-cc16-49f4-a427-ad76b7c886b4" alt="Spiderman" />
+  </p>
+
+  <p>
     <a href="https://kaldlabs.github.io/kietdo-portfolio/">
       <img src="https://img.shields.io/badge/Portfolio-Live_Site-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
